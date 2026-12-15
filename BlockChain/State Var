@@ -1,0 +1,5 @@
+State Variable: Solidity mein state variable wo variable hota hai jo Smart Contract ke andar declare hota hai aur uski value Blockchain par permanently store hoti hai.
+
+state variable --> permanently store on blockchain and they cost a lot of money
+
+transaction --> jo bhi humare blockchain ke state mein change late hein unsab ko hum transaction kehte hein 

@@ -1,0 +1,5 @@
+1. Pure Function -->> ye state variable se deal nhi kerta
+2. View Function -->> ye state variable ko read kerte hein
+3. Function -->> ye woh function hote hein jo state varible ko write aur read kerte aur ye
+na toh pure aur naahi view funtion hote
+4. constructor -->> constructor woh function hote hein jo deployement ke time pe sab se pehle call hote yani jab deploy kerte ho toh ussi time constructor call hojaeynge

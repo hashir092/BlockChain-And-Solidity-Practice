@@ -1,0 +1,4 @@
+export PATH="$PATH:/c/Users/Faisal/.foundry/bin"
+ls ~/.foundry/bin
+foundryup
+forge --version

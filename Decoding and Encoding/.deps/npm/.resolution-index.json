@@ -1,0 +1,18 @@
+{
+  "contracts/Encoding.sol": {
+    "__sources__": {
+      "contracts/Encoding.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.20;\r\n\r\ncontract EncodingExample {\r\n\r\n    function encodeData(\r\n        uint256 age,\r\n        string memory name\r\n    ) public pure returns (bytes memory) {\r\n\r\n        bytes memory data = abi.encode(age, name);\r\n\r\n        return data;\r\n    }\r\n}",
+        "file": "contracts/Encoding.sol"
+      }
+    }
+  },
+  "contracts/Decoding.sol": {
+    "__sources__": {
+      "contracts/Decoding.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.20;\r\n\r\ncontract DecodingExample {\r\n\r\n    function decodeData(\r\n        bytes memory data\r\n    ) public pure returns (uint256, string memory) {\r\n\r\n    (uint256 age, string memory name) = abi.decode(data, (uint256, string));\r\n\r\n        return (age, name);\r\n    }\r\n}",
+        "file": "contracts/Decoding.sol"
+      }
+    }
+  }
+}

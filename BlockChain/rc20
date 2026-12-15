@@ -1,0 +1,46 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+contract IbsamToken {
+
+    string public name = "Hashir Token";
+    string public symbol = "HSH";
+
+    uint256 public totalSupply = 1000000;
+
+    address public owner;
+
+    mapping(address => uint256) public balanceOf;
+
+    constructor() {
+        owner = msg.sender;
+        balanceOf[msg.sender] = totalSupply;
+    }
+}
+
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+
+contract HashirToken is ERC20 {
+
+    constructor() ERC20("Hashir Token", "HSH") {
+        _mint(msg.sender, 1000000 * 10 ** decimals());
+    }
+}
+
+
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+import {ERC20} from "https://github.com/OpenZeppelin/openzeppelin-contracts/blob/v5.4.0/contracts/token/ERC20/ERC20.sol";
+
+contract HashirToken is ERC20 {
+
+    constructor(uint256 initialSupply)
+        ERC20("Hashir Token", "HSH")
+    {
+        _mint(msg.sender, initialSupply * 10 ** decimals());
+    }
+}

@@ -1,0 +1,70 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "age",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "name",
+						"type": "string"
+					}
+				],
+				"name": "encodeData",
+				"outputs": [
+					{
+						"internalType": "bytes",
+						"name": "",
+						"type": "bytes"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/Encoding.sol": "EncodingExample"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/Encoding.sol": {
+			"keccak256": "0x072ab39da272860309e6f0d3b86c76ab5cfc2979b410209a064b6b8f3ca7c8e2",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a4ce2a7bf88a8c8142fb8b8f0ac401318cd53b9aa81e1a32b466e9c46ca0046a",
+				"dweb:/ipfs/QmVTMDAgbiFuvSv9B93Jmq2kj8dhZQ15uhb54nqmtRH8U5"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,31 @@
+1. Memory kab use karte hain?
+memory tab use karte hain jab function ke andar temporary data create ya modify karna ho.
+Mostly in data types:
+- String
+- Array
+- Struct
+- Dynamic bytes
+function getName() public pure returns (string memory) {
+    string memory name = "Hashir";
+    return name;
+}
+Yahan name temporary memory mein store hai.
+
+2. Calldata kab use karte hain?
+calldata tab use karte hain jab function ke andar bahar se data receive karna ho aur us data ko modify nahi karna ho.
+Mostly in data types:
+- String
+- Array
+- Struct
+- Dynamic bytes
+function setName(string calldata name) public {
+    // name ko read kar sakte hain
+    // lekin modify nahi kar sakte
+}
+Yahan name user se input ke through receive ho raha hai.
+
+Memory
+ = Temporary data jo function ke andar use ya modify karna hai.
+
+Calldata
+ = Function ke bahar se aane wala read-only input data.

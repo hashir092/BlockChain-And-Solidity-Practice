@@ -1,0 +1,11 @@
+1. Blockchain: Digital database jisme data blocks ki form mein store hota hai aur blocks aapas mein connected hote hain
+
+2. Smart Contract: Blockchain par stored program jo predefined conditions ke mutabiq execute hota hai
+
+3.Ethereum: Ethereum ek decentralized blockchain platform hai jahan cryptocurrency transfer karne ke ilawa Smart Contracts aur Decentralized Applications (DApps) bhi banayi aur chalayi ja sakti hain
+
+4. ETH (Ether): Ethereum ki native cryptocurrency, jo gas fees pay karne ke kaam aati hai.
+
+5. Solidity: Programming language jisme Ethereum blockchain par smart contracts likhe jate hain
+
+6. Decentralized Application (DApp): Aisi application jo blockchain aur smart contracts par kaam karti hai aur jiska control kisi ek central authority ke paas nahi hota

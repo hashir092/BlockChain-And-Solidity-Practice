@@ -1,0 +1,56 @@
+1. Blockchain: Digital database jisme data blocks ki form mein store hota hai aur blocks aapas mein connected hote hain.
+
+2. Block: Data aur transactions store karne wala container.
+
+3. Decentralization: Kisi ek authority ke bajaye multiple computers mil kar system chalate hain.
+
+4. Node: Computer jo blockchain network ka hissa hota hai.
+
+5. Hash: Data ka unique digital fingerprint.
+
+6. Cryptocurrency: Digital currency jo cryptography use karti hai.
+
+7. Ethereum: Blockchain platform jahan smart contracts aur decentralized applications chalti hain.
+
+8. ETH (Ether): Ethereum ki native cryptocurrency, jo gas fees pay karne ke kaam aati hai.
+
+9. Smart Contract: Blockchain par stored program jo predefined conditions ke mutabiq execute hota hai.
+
+10. Solidity: Programming language jisme Ethereum smart contracts likhe jate hain.
+
+11. EVM: Ethereum Virtual Machine, jo smart contracts ka code execute karti hai.
+
+12. Gas Fee: Blockchain par transaction ya smart contract execute karne ki fee.
+
+13. Wallet: Tool jo tumhari crypto keys manage karta hai aur blockchain transactions mein help karta hai.
+
+14. MetaMask: Popular crypto wallet jo Ethereum network se connect hota hai.
+
+15. Public Address: Wallet ka address jahan tum crypto receive kar sakte ho.
+
+16. Private Key: Secret key jo tumhare wallet ke funds ko control karne mein help karti hai.
+
+17. Seed Phrase: 12 ya 24 secret words jinse wallet recover kiya ja sakta hai.
+
+18. Transaction: Blockchain par koi action, jaise ETH transfer karna.
+
+19. Mining: Proof of Work network mein naye blocks create aur verify karne ka process.
+
+20. Validator: Proof of Stake network mein transactions aur blocks verify karne wala participant.
+
+21. DApp: Decentralized Application jo blockchain aur smart contracts use karti hai.
+
+22. Testnet: Blockchain ka testing network jahan practice ke liye test coins use hote hain.
+
+23. Mainnet: Actual blockchain network jahan real transactions hoti hain.
+
+24. Token: Existing blockchain par smart contract ke zariye banaya gaya digital asset.
+
+25. Deployment: Smart contract ko blockchain par publish karna.
+
+26. Proof of Work (PoW): Consensus mechanism jisme miners computational power use karke mathematical puzzle solve karte hain.
+
+27. Proof of Stake (PoS): Consensus mechanism jisme validators apne cryptocurrency coins stake karke transactions verify karte hain.
+
+28. Peer-to-Peer (P2P): Do computers ya users ke darmiyan directly communication, bina kisi central middleman ke.
+
