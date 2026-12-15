@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { color-scheme: dark; }
+  body {
+    @apply bg-[#07070d] text-zinc-200 font-sans antialiased min-h-screen;
+    background-image:
+      radial-gradient(60rem 30rem at 10% -10%, rgba(99,102,241,.18), transparent 60%),
+      radial-gradient(50rem 30rem at 100% 0%, rgba(16,185,129,.10), transparent 60%);
+    background-attachment: fixed;
+  }
+  input, select, textarea { @apply outline-none; }
+}
+
+@layer components {
+  .glass { @apply rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-xl; }
+  .field {
+    @apply w-full rounded-xl border border-white/10 bg-black/30 px-4 py-3 text-sm text-zinc-100
+           placeholder:text-zinc-600 transition focus:border-violet-500/60 focus:ring-2 focus:ring-violet-500/20;
+  }
+  .label { @apply mb-1.5 block text-xs font-medium text-zinc-400; }
+  .btn-primary {
+    @apply inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-indigo-500 to-violet-600
+           px-5 py-3.5 text-sm font-semibold text-white shadow-glow transition
+           hover:brightness-110 active:scale-[.99] disabled:cursor-not-allowed disabled:opacity-40 disabled:shadow-none;
+  }
+}
+
+@keyframes toast-in { from { opacity: 0; transform: translateX(16px); } to { opacity: 1; transform: none; } }
+.toast-in { animation: toast-in .25s ease-out; }
+@media (prefers-reduced-motion: reduce) { .toast-in { animation: none; } }

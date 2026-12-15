@@ -1,0 +1,40 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+// contract Deposit {
+//     enum FundType {
+//         Zakat,
+//         Sadqah,
+//         GeneralDonation
+//     }
+//     // Har wallet ka deposit record hoga
+//     //mapping(address => uint256) public deposits;
+//     mapping(address => mapping(FundType => uint256)) public deposits;
+
+//     // ETH deposit karne ka function
+//     function fundMe() public payable {
+//         // Minimum deposit 0.1 ETH hona chahiye
+//         require(msg.value >= 0.1 ether, "Minimum deposit is 0.1 ETH");
+
+//         // Sender ke address ke against amount save karo
+//         deposits[msg.sender] += msg.value;
+//     }
+// }
+
+contract Deposit {
+
+    enum FundType {
+        Zakat,
+        Sadqah,
+        GeneralDonation
+    }
+
+    mapping(address => mapping(FundType => uint256)) public deposits;
+
+    function fundMe(FundType _type) public payable {
+
+        require(msg.value >= 0.1 ether, "Minimum deposit is 0.1 ETH");
+
+        deposits[msg.sender][_type] += msg.value;
+    }
+}
